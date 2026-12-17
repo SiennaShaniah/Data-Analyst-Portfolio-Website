@@ -310,7 +310,7 @@ function App() {
             </p>
             <div className="contact-actions">
               <a className="button button-primary" href="mailto:laredoshiennab@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-              <a className="button button-secondary" href="https://www.linkedin.com/in/shienna-laredo-b462b733b" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+              <a className="button button-secondary" href="https://www.linkedin.com/in/shienna-laredo-0324163b8/" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
             </div>
             <div className="contact-cv"><CvDownload /></div>
             <div className="contact-details">
